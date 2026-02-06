@@ -2,7 +2,7 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { Laptop, Smartphone, Globe, ShieldCheck } from "lucide-react";
+import { Laptop, Smartphone } from "lucide-react";
 
 export const SessionCard = ({ session, isCurrent, onRevoke }: any) => {
   return (
