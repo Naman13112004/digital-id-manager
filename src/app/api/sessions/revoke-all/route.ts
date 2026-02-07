@@ -3,7 +3,7 @@ import { db } from '@/lib/prisma';
 import { hashToken } from '@/lib/auth-utils';
 import { cookies } from 'next/headers';
 
-export async function POST(req: Request) {
+export async function DELETE(req: Request) {
   const userId = req.headers.get('x-user-id');
   const cookieStore = await cookies();
   const currentToken = cookieStore.get('refreshToken')?.value;
